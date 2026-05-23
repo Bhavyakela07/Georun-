@@ -1,0 +1,13 @@
+# Frontend dependencies
+node_modules/
+dist/
+.env.local
+
+# Backend dependencies
+.venv/
+__pycache__/
+*.pyc
+*.db
+
+# macOS
+.DS_Store

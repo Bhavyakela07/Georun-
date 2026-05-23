@@ -1,0 +1,204 @@
+.leaderboard-page {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.category-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 3rem;
+  padding: 0.5rem;
+  border-radius: 40px;
+  flex-wrap: wrap;
+}
+
+.tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: transparent;
+  border: none;
+  border-radius: 30px;
+  color: var(--text-secondary);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tab-btn:hover {
+  color: var(--text-primary);
+  background: var(--bg-tertiary);
+}
+
+.tab-btn.active {
+  background: var(--accent-primary);
+  color: white;
+  box-shadow: 0 4px 15px var(--accent-glow);
+}
+
+.leaderboard-content {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+/* Podium Styles */
+.podium-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  min-height: 350px;
+}
+
+.podium-spot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 140px;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.podium-spot:hover {
+  transform: translateY(-10px);
+}
+
+.podium-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 3px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+.rank-1 .podium-avatar {
+  width: 110px;
+  height: 110px;
+}
+
+.avatar-initial {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.rank-1 .avatar-initial {
+  font-size: 2.5rem;
+}
+
+.rank-badge {
+  position: absolute;
+  bottom: -10px;
+  color: white;
+  font-weight: 800;
+  font-size: 1rem;
+  padding: 0.2rem 0.8rem;
+  border-radius: 20px;
+  border: 2px solid var(--bg-primary);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.podium-info {
+  text-center: center;
+  margin-bottom: 1rem;
+}
+
+.podium-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 130px;
+  text-align: center;
+}
+
+.podium-value {
+  font-weight: 800;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.podium-pillar {
+  width: 100%;
+  border-radius: 12px 12px 0 0;
+  box-shadow: inset 0 2px 10px rgba(255,255,255,0.1);
+  border: 1px solid var(--border-subtle);
+  border-bottom: none;
+}
+
+/* Table Styles */
+.leaderboard-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.leaderboard-table th {
+  text-align: left;
+  padding: 1rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.leaderboard-table td {
+  padding: 1.25rem 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: middle;
+}
+
+.leaderboard-table tr:last-child td {
+  border-bottom: none;
+}
+
+.leaderboard-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.leaderboard-table tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.rank-col {
+  font-weight: 700;
+  color: var(--text-secondary);
+  width: 80px;
+}
+
+.runner-cell-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-weight: 600;
+}
+
+.mini-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+.score-col {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
